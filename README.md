@@ -1,5 +1,5 @@
 # game
 Educational game, called Diophantia
 This is an initial version. Thanks for checking out.
-download: https://github.com/aourid/game/releases
+download: [here](https://github.com/aourid/game/releases)
 
